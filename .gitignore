@@ -1,0 +1,16 @@
+**/__pycache__
+.env
+.vscode
+**/.venv
+wandb
+*.egg-info
+**/logs/*
+!**/logs/.gitkeep
+
+data_pipeline/master_schema.json
+data_pipeline/data/extracted_json/*
+data_pipeline/data/extracted_md/*
+data_pipeline/data/raw/pdf/*
+!data_pipeline/data/extracted_json/.gitkeep
+!data_pipeline/data/extracted_md/.gitkeep
+!data_pipeline/data/raw/pdf/.gitkeep
