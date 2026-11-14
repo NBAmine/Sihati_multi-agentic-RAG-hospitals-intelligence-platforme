@@ -1,16 +1,40 @@
-**/__pycache__
-.env
-.vscode
-**/.venv
-wandb
-*.egg-info
-**/logs/*
-!**/logs/.gitkeep
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
 
-data_pipeline/master_schema.json
-data_pipeline/data/extracted_json/*
-data_pipeline/data/extracted_md/*
-data_pipeline/data/raw/pdf/*
-!data_pipeline/data/extracted_json/.gitkeep
-!data_pipeline/data/extracted_md/.gitkeep
-!data_pipeline/data/raw/pdf/.gitkeep
+# Environments & IDEs
+.env
+.secrets.env
+.venv/
+env/
+venv/
+.*/
+AGENTS.md
+
+# Logging & Monitoring
+logs/
+*.log
+wandb/
+.gemini_batches/
+tests/
+tmp/
+api/
+docs/
+
+# Data Guardrails (Never commit raw scraped dumps)
+data/raw/documents/*
+!data/raw/samples/
+!data/raw/samples/**
+
+# Keep placeholders for source folders outside the collection step
+/src/agents/*
+/src/core/*
+/src/graph/*
+/src/pipeline/*
+/src/schemas/*
+/src/utils/*
+!/src/*/.gitkeep

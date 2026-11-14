@@ -1,0 +1,603 @@
+{
+  "regions": [
+    {
+      "id": "region_tanger_tetouan_al_hoceima",
+      "name_fr": "Tanger-Tétouan-Al Hoceïma",
+      "name_ar": "طنجة - تطوان - الحسيمة",
+      "code_hcp": "01"
+    },
+    {
+      "id": "region_l_oriental",
+      "name_fr": "L'Oriental",
+      "name_ar": "الشرق",
+      "code_hcp": "02"
+    },
+    {
+      "id": "region_fes_meknes",
+      "name_fr": "Fès-Meknès",
+      "name_ar": "فاس - مكناس",
+      "code_hcp": "03"
+    },
+    {
+      "id": "region_rabat_sale_kenitra",
+      "name_fr": "Rabat-Salé-Kénitra",
+      "name_ar": "الرباط - سلا - القنيطرة",
+      "code_hcp": "04"
+    },
+    {
+      "id": "region_beni_mellal_khenifra",
+      "name_fr": "Béni Mellal-Khénifra",
+      "name_ar": "بني ملال - خنيفرة",
+      "code_hcp": "05"
+    },
+    {
+      "id": "region_casablanca_settat",
+      "name_fr": "Casablanca-Settat",
+      "name_ar": "الدار البيضاء - سطات",
+      "code_hcp": "06"
+    },
+    {
+      "id": "region_marrakech_safi",
+      "name_fr": "Marrakech-Safi",
+      "name_ar": "مراكش - آسفي",
+      "code_hcp": "07"
+    },
+    {
+      "id": "region_draa_tafilalet",
+      "name_fr": "Drâa-Tafilalet",
+      "name_ar": "درعة - تافيلالت",
+      "code_hcp": "08"
+    },
+    {
+      "id": "region_souss_massa",
+      "name_fr": "Souss-Massa",
+      "name_ar": "سوس - ماسة",
+      "code_hcp": "09"
+    },
+    {
+      "id": "region_guelmim_oued_noun",
+      "name_fr": "Guelmim-Oued Noun",
+      "name_ar": "كلميم - واد نون",
+      "code_hcp": "10"
+    },
+    {
+      "id": "region_laayoune_sakia_el_hamra",
+      "name_fr": "Laâyoune-Sakia El Hamra",
+      "name_ar": "العيون - الساقية الحمراء",
+      "code_hcp": "11"
+    },
+    {
+      "id": "region_dakhla_oued_ed_dahab",
+      "name_fr": "Dakhla-Oued Ed-Dahab",
+      "name_ar": "الداخلة - وادي الذهب",
+      "code_hcp": "12"
+    }
+  ],
+  "provinces": [
+    {
+      "id": "prefecture_tanger_assilah",
+      "name_fr": "Tanger-Assilah",
+      "name_ar": "طنجة - أصيلة",
+      "type": "prefecture",
+      "region_id": "region_tanger_tetouan_al_hoceima"
+    },
+    {
+      "id": "prefecture_mdiq_fnideq",
+      "name_fr": "M'diq-Fnideq",
+      "name_ar": "المضيق - الفنيدق",
+      "type": "prefecture",
+      "region_id": "region_tanger_tetouan_al_hoceima"
+    },
+    {
+      "id": "province_tetouan",
+      "name_fr": "Tétouan",
+      "name_ar": "تطوان",
+      "type": "province",
+      "region_id": "region_tanger_tetouan_al_hoceima"
+    },
+    {
+      "id": "province_fahs_anjra",
+      "name_fr": "Fahs-Anjra",
+      "name_ar": "الفحص - أنجرة",
+      "type": "province",
+      "region_id": "region_tanger_tetouan_al_hoceima"
+    },
+    {
+      "id": "province_larache",
+      "name_fr": "Larache",
+      "name_ar": "العرائش",
+      "type": "province",
+      "region_id": "region_tanger_tetouan_al_hoceima"
+    },
+    {
+      "id": "province_al_hoceima",
+      "name_fr": "Al Hoceïma",
+      "name_ar": "الحسيمة",
+      "type": "province",
+      "region_id": "region_tanger_tetouan_al_hoceima"
+    },
+    {
+      "id": "province_chefchaouen",
+      "name_fr": "Chefchaouen",
+      "name_ar": "شفشاون",
+      "type": "province",
+      "region_id": "region_tanger_tetouan_al_hoceima"
+    },
+    {
+      "id": "province_ouezzane",
+      "name_fr": "Ouezzane",
+      "name_ar": "وزان",
+      "type": "province",
+      "region_id": "region_tanger_tetouan_al_hoceima"
+    },
+    {
+      "id": "prefecture_oujda_angad",
+      "name_fr": "Oujda-Angad",
+      "name_ar": "وجدة - أنكاد",
+      "type": "prefecture",
+      "region_id": "region_l_oriental"
+    },
+    {
+      "id": "province_nador",
+      "name_fr": "Nador",
+      "name_ar": "الناظور",
+      "type": "province",
+      "region_id": "region_l_oriental"
+    },
+    {
+      "id": "province_berkane",
+      "name_fr": "Berkane",
+      "name_ar": "بركان",
+      "type": "province",
+      "region_id": "region_l_oriental"
+    },
+    {
+      "id": "province_taourirt",
+      "name_fr": "Taourirt",
+      "name_ar": "تاوريرت",
+      "type": "province",
+      "region_id": "region_l_oriental"
+    },
+    {
+      "id": "province_jerada",
+      "name_fr": "Jerada",
+      "name_ar": "جرادة",
+      "type": "province",
+      "region_id": "region_l_oriental"
+    },
+    {
+      "id": "province_figuig",
+      "name_fr": "Figuig",
+      "name_ar": "فكيك",
+      "type": "province",
+      "region_id": "region_l_oriental"
+    },
+    {
+      "id": "province_guercif",
+      "name_fr": "Guercif",
+      "name_ar": "جرسيف",
+      "type": "province",
+      "region_id": "region_l_oriental"
+    },
+    {
+      "id": "province_driouch",
+      "name_fr": "Driouch",
+      "name_ar": "الدريوش",
+      "type": "province",
+      "region_id": "region_l_oriental"
+    },
+    {
+      "id": "prefecture_fes",
+      "name_fr": "Fès",
+      "name_ar": "فاس",
+      "type": "prefecture",
+      "region_id": "region_fes_meknes"
+    },
+    {
+      "id": "prefecture_meknes",
+      "name_fr": "Meknès",
+      "name_ar": "مكناس",
+      "type": "prefecture",
+      "region_id": "region_fes_meknes"
+    },
+    {
+      "id": "province_el_hajeb",
+      "name_fr": "El Hajeb",
+      "name_ar": "الحاجب",
+      "type": "province",
+      "region_id": "region_fes_meknes"
+    },
+    {
+      "id": "province_ifrane",
+      "name_fr": "Ifrane",
+      "name_ar": "إفران",
+      "type": "province",
+      "region_id": "region_fes_meknes"
+    },
+    {
+      "id": "province_moulay_yaacoub",
+      "name_fr": "Moulay Yaâcoub",
+      "name_ar": "مولاي يعقوب",
+      "type": "province",
+      "region_id": "region_fes_meknes"
+    },
+    {
+      "id": "province_sefrou",
+      "name_fr": "Séfrou",
+      "name_ar": "صفرو",
+      "type": "province",
+      "region_id": "region_fes_meknes"
+    },
+    {
+      "id": "province_boulemane",
+      "name_fr": "Boulemane",
+      "name_ar": "بولمان",
+      "type": "province",
+      "region_id": "region_fes_meknes"
+    },
+    {
+      "id": "province_taounate",
+      "name_fr": "Taounate",
+      "name_ar": "تاونات",
+      "type": "province",
+      "region_id": "region_fes_meknes"
+    },
+    {
+      "id": "province_taza",
+      "name_fr": "Taza",
+      "name_ar": "تازة",
+      "type": "province",
+      "region_id": "region_fes_meknes"
+    },
+    {
+      "id": "prefecture_rabat",
+      "name_fr": "Rabat",
+      "name_ar": "الرباط",
+      "type": "prefecture",
+      "region_id": "region_rabat_sale_kenitra"
+    },
+    {
+      "id": "prefecture_sale",
+      "name_fr": "Salé",
+      "name_ar": "سلا",
+      "type": "prefecture",
+      "region_id": "region_rabat_sale_kenitra"
+    },
+    {
+      "id": "prefecture_skhirate_temara",
+      "name_fr": "Skhirate-Témara",
+      "name_ar": "الصخيرات - تمارة",
+      "type": "prefecture",
+      "region_id": "region_rabat_sale_kenitra"
+    },
+    {
+      "id": "province_kenitra",
+      "name_fr": "Kénitra",
+      "name_ar": "القنيطرة",
+      "type": "province",
+      "region_id": "region_rabat_sale_kenitra"
+    },
+    {
+      "id": "province_khemisset",
+      "name_fr": "Khémisset",
+      "name_ar": "الخميسات",
+      "type": "province",
+      "region_id": "region_rabat_sale_kenitra"
+    },
+    {
+      "id": "province_sidi_kacem",
+      "name_fr": "Sidi Kacem",
+      "name_ar": "سيدي قاسم",
+      "type": "province",
+      "region_id": "region_rabat_sale_kenitra"
+    },
+    {
+      "id": "province_sidi_slimane",
+      "name_fr": "Sidi Slimane",
+      "name_ar": "سيدي سليمان",
+      "type": "province",
+      "region_id": "region_rabat_sale_kenitra"
+    },
+    {
+      "id": "province_beni_mellal",
+      "name_fr": "Béni Mellal",
+      "name_ar": "بني ملال",
+      "type": "province",
+      "region_id": "region_beni_mellal_khenifra"
+    },
+    {
+      "id": "province_azilal",
+      "name_fr": "Azilal",
+      "name_ar": "أزيلال",
+      "type": "province",
+      "region_id": "region_beni_mellal_khenifra"
+    },
+    {
+      "id": "province_fquih_ben_salah",
+      "name_fr": "Fquih Ben Salah",
+      "name_ar": "الفقيه بن صالح",
+      "type": "province",
+      "region_id": "region_beni_mellal_khenifra"
+    },
+    {
+      "id": "province_khenifra",
+      "name_fr": "Khénifra",
+      "name_ar": "خنيفرة",
+      "type": "province",
+      "region_id": "region_beni_mellal_khenifra"
+    },
+    {
+      "id": "province_khouribga",
+      "name_fr": "Khouribga",
+      "name_ar": "خريبكة",
+      "type": "province",
+      "region_id": "region_beni_mellal_khenifra"
+    },
+    {
+      "id": "prefecture_casablanca",
+      "name_fr": "Casablanca",
+      "name_ar": "الدار البيضاء",
+      "type": "prefecture",
+      "region_id": "region_casablanca_settat"
+    },
+    {
+      "id": "prefecture_mohammedia",
+      "name_fr": "Mohammédia",
+      "name_ar": "المحمدية",
+      "type": "prefecture",
+      "region_id": "region_casablanca_settat"
+    },
+    {
+      "id": "province_el_jadida",
+      "name_fr": "El Jadida",
+      "name_ar": "الجديدة",
+      "type": "province",
+      "region_id": "region_casablanca_settat"
+    },
+    {
+      "id": "province_nouaceur",
+      "name_fr": "Nouaceur",
+      "name_ar": "النواصر",
+      "type": "province",
+      "region_id": "region_casablanca_settat"
+    },
+    {
+      "id": "province_mediouna",
+      "name_fr": "Médiouna",
+      "name_ar": "مديونة",
+      "type": "province",
+      "region_id": "region_casablanca_settat"
+    },
+    {
+      "id": "province_benslimane",
+      "name_fr": "Benslimane",
+      "name_ar": "بنسليمان",
+      "type": "province",
+      "region_id": "region_casablanca_settat"
+    },
+    {
+      "id": "province_berrechid",
+      "name_fr": "Berrechid",
+      "name_ar": "برشيد",
+      "type": "province",
+      "region_id": "region_casablanca_settat"
+    },
+    {
+      "id": "province_settat",
+      "name_fr": "Settat",
+      "name_ar": "سطات",
+      "type": "province",
+      "region_id": "region_casablanca_settat"
+    },
+    {
+      "id": "province_sidi_bennour",
+      "name_fr": "Sidi Bennour",
+      "name_ar": "سيدي بنور",
+      "type": "province",
+      "region_id": "region_casablanca_settat"
+    },
+    {
+      "id": "prefecture_marrakech",
+      "name_fr": "Marrakech",
+      "name_ar": "مراكش",
+      "type": "prefecture",
+      "region_id": "region_marrakech_safi"
+    },
+    {
+      "id": "province_chichaoua",
+      "name_fr": "Chichaoua",
+      "name_ar": "شيشاوة",
+      "type": "province",
+      "region_id": "region_marrakech_safi"
+    },
+    {
+      "id": "province_al_haouz",
+      "name_fr": "Al Haouz",
+      "name_ar": "الحوز",
+      "type": "province",
+      "region_id": "region_marrakech_safi"
+    },
+    {
+      "id": "province_el_kelaa_des_sraghna",
+      "name_fr": "El Kelâa des Sraghna",
+      "name_ar": "قلعة السراغنة",
+      "type": "province",
+      "region_id": "region_marrakech_safi"
+    },
+    {
+      "id": "province_essaouira",
+      "name_fr": "Essaouira",
+      "name_ar": "الصويرة",
+      "type": "province",
+      "region_id": "region_marrakech_safi"
+    },
+    {
+      "id": "province_rehamna",
+      "name_fr": "Rehamna",
+      "name_ar": "الرحامنة",
+      "type": "province",
+      "region_id": "region_marrakech_safi"
+    },
+    {
+      "id": "province_safi",
+      "name_fr": "Safi",
+      "name_ar": "آسفي",
+      "type": "province",
+      "region_id": "region_marrakech_safi"
+    },
+    {
+      "id": "province_youssoufia",
+      "name_fr": "Youssoufia",
+      "name_ar": "اليوسفية",
+      "type": "province",
+      "region_id": "region_marrakech_safi"
+    },
+    {
+      "id": "province_errachidia",
+      "name_fr": "Errachidia",
+      "name_ar": "الرشيدية",
+      "type": "province",
+      "region_id": "region_draa_tafilalet"
+    },
+    {
+      "id": "province_ouarzazate",
+      "name_fr": "Ouarzazate",
+      "name_ar": "ورزازات",
+      "type": "province",
+      "region_id": "region_draa_tafilalet"
+    },
+    {
+      "id": "province_midelt",
+      "name_fr": "Midelt",
+      "name_ar": "ميدلت",
+      "type": "province",
+      "region_id": "region_draa_tafilalet"
+    },
+    {
+      "id": "province_tinghir",
+      "name_fr": "Tinghir",
+      "name_ar": "تنغير",
+      "type": "province",
+      "region_id": "region_draa_tafilalet"
+    },
+    {
+      "id": "province_zagora",
+      "name_fr": "Zagora",
+      "name_ar": "زاكورة",
+      "type": "province",
+      "region_id": "region_draa_tafilalet"
+    },
+    {
+      "id": "prefecture_agadir_ida_outanane",
+      "name_fr": "Agadir Ida-Outanane",
+      "name_ar": "أكادير إدا وتنان",
+      "type": "prefecture",
+      "region_id": "region_souss_massa"
+    },
+    {
+      "id": "prefecture_inezgane_ait_melloul",
+      "name_fr": "Inezgane-Aït Melloul",
+      "name_ar": "إنزكان - أيت ملول",
+      "type": "prefecture",
+      "region_id": "region_souss_massa"
+    },
+    {
+      "id": "province_chtouka_ait_baha",
+      "name_fr": "Chtouka-Aït Baha",
+      "name_ar": "شتوكة - أيت باها",
+      "type": "province",
+      "region_id": "region_souss_massa"
+    },
+    {
+      "id": "province_taroudant",
+      "name_fr": "Taroudant",
+      "name_ar": "تارودانت",
+      "type": "province",
+      "region_id": "region_souss_massa"
+    },
+    {
+      "id": "province_tiznit",
+      "name_fr": "Tiznit",
+      "name_ar": "تيزنيت",
+      "type": "province",
+      "region_id": "region_souss_massa"
+    },
+    {
+      "id": "province_tata",
+      "name_fr": "Tata",
+      "name_ar": "طاطا",
+      "type": "province",
+      "region_id": "region_souss_massa"
+    },
+    {
+      "id": "province_guelmim",
+      "name_fr": "Guelmim",
+      "name_ar": "كلميم",
+      "type": "province",
+      "region_id": "region_guelmim_oued_noun"
+    },
+    {
+      "id": "province_assa_zag",
+      "name_fr": "Assa-Zag",
+      "name_ar": "آسا - الزاك",
+      "type": "province",
+      "region_id": "region_guelmim_oued_noun"
+    },
+    {
+      "id": "province_tan_tan",
+      "name_fr": "Tan-Tan",
+      "name_ar": "طانطان",
+      "type": "province",
+      "region_id": "region_guelmim_oued_noun"
+    },
+    {
+      "id": "province_sidi_ifni",
+      "name_fr": "Sidi Ifni",
+      "name_ar": "سيدي إفني",
+      "type": "province",
+      "region_id": "region_guelmim_oued_noun"
+    },
+    {
+      "id": "province_laayoune",
+      "name_fr": "Laâyoune",
+      "name_ar": "العيون",
+      "type": "province",
+      "region_id": "region_laayoune_sakia_el_hamra"
+    },
+    {
+      "id": "province_boujdour",
+      "name_fr": "Boujdour",
+      "name_ar": "بوجدور",
+      "type": "province",
+      "region_id": "region_laayoune_sakia_el_hamra"
+    },
+    {
+      "id": "province_tarfaya",
+      "name_fr": "Tarfaya",
+      "name_ar": "طرفاية",
+      "type": "province",
+      "region_id": "region_laayoune_sakia_el_hamra"
+    },
+    {
+      "id": "province_es_semara",
+      "name_fr": "Es-Semara",
+      "name_ar": "السمارة",
+      "type": "province",
+      "region_id": "region_laayoune_sakia_el_hamra"
+    },
+    {
+      "id": "province_oued_ed_dahab",
+      "name_fr": "Oued Ed-Dahab",
+      "name_ar": "وادي الذهب",
+      "type": "province",
+      "region_id": "region_dakhla_oued_ed_dahab"
+    },
+    {
+      "id": "province_aousserd",
+      "name_fr": "Aousserd",
+      "name_ar": "أوسرد",
+      "type": "province",
+      "region_id": "region_dakhla_oued_ed_dahab"
+    }
+  ]
+}

@@ -1,24 +1,25 @@
-# Sihati - Moroccan Hospitals Intelligence Platforme
+# Sihati · Moroccan Hospital Intelligence
 
-**Sihati** (Arabic for "My Health") is an AI-powered platform designed to transform fragmented Moroccan hospital reports into an interactive, high-fidelity Knowledge Graph. 
+Sihati is a work-in-progress project that aims to make public information about Morocco’s hospitals easier to find and trace back to its sources. The goal is to turn published reports and statistics into structured hospital data, connect that data in a knowledge graph, and answer questions with references to the original publications.
 
-By combining **GraphRAG** (Knowledge Graph + Vector Search) with a **Multi-Agent Orchestration** layer, the platform provides precise, context-aware insights into hospital infrastructure, capacities, and regional healthcare trends.
+The first release covers **document collection**. Scrapy spiders discover public documents from the Haut-Commissariat au Plan (HCP) and Cour des comptes, save the original files locally, and record crawl runs and download outcomes in Supabase. The collection guide walks through source discovery, crawl limits, deduplication, and the role of each script. [Collection guide](src/collection/README.md)
 
-## Repository Structure
+## Project structure
 
-```
-Moroccan_hospitals_project/
-├── data_pipeline/   # ETL pipeline: PDF → Markdown → JSON → Neo4j + Vector Index
-├── backend/         # API server 
-└── frontend/        # User interface
-```
+| Path | Contents |
+| --- | --- |
+| `src/collection/` | Typer CLI, Scrapy spiders, download pipeline, and Supabase repository for crawl metadata. [Collection code](src/collection/) |
+| `src/config/` | Shared paths, logging configuration, and environment-backed service settings. [Configuration](src/config/) |
+| `data/schemas/` | Reference data for Morocco’s administrative divisions. [Administrative divisions](data/schemas/morocco_administrative_divisions.json) |
+| `supabase/migrations/` | SQL migrations for tracking crawl runs and download events. [Migrations](supabase/migrations/) |
+| `environment.yaml` | Conda environment definition for Python 3.13. [Environment file](environment.yaml) |
 
-Each subdirectory has its own `README.md` with detailed setup and usage instructions.
+The other directories under `src/` contain placeholders for later stages, including `pipeline/`, `graph/`, and `agents/`.
 
-The `data_pipeline` is the foundation — it must be run first to populate the database before the backend and frontend are functional.
+## Coming next
 
-## Quick Start
-
-1. **Data Pipeline** — follow `data_pipeline/README.md` to set up the Conda / Python venv environment, configure `.env`, and run the pipeline stages in order.
-2. **Backend** — see `backend/README.md` *(coming soon)*.
-3. **Frontend** — see `frontend/README.md` *(coming soon)*.
+- **More document sources.** Add spiders for additional Moroccan public sources beyond HCP and Cour des comptes.
+- **PDF parsing and data validation.** Extract text and tables from collected reports, turn relevant findings into structured records, and retain links to the source documents.
+- **Knowledge graph setup.** Resolve hospital names across sources and connect facilities to their locations, administrative divisions, and supporting publications.
+- **Retrieval-augmented generation (RAG).** Retrieve relevant graph records and document passages to answer questions with citations a reader can follow.
+- **Agent and API integration.** Make the retrieval and question-answering workflow accessible through an API and connect it to the planned agent workflows.
